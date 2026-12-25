@@ -1,7 +1,7 @@
 {
   "required": true,
   "package": "dev.robustum.core.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "mixins": [
     "codec.IngredientAccessor",
     "tag.ServerTagManagerHolderMixin",
